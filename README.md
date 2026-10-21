@@ -81,6 +81,19 @@ Extraídas do ledger de execuções — não são estimativas de marketing:
 | Releases versionadas | **69** versões com changelog disciplinado |
 | Painéis Grafana | provisionados (engenharia + watchdog) |
 
+### Como medimos
+
+Cada número da tabela vem de uma fonte verificável no código-fonte — não de estimativa:
+
+| Métrica | Fonte |
+|---|---|
+| Agentes catalogados | `agents.json` validado por `agents.schema.json` |
+| Testes / cobertura | `pytest --collect-only` + gate de cobertura do `pytest.ini` |
+| Linhas do núcleo | `orchestrator.py` (pipeline principal) |
+| Runs, sucesso, retries | ledger append-only de execuções (`orchestrator_runs.jsonl`) |
+| Avaliação de roteamento | `routing_eval_set.json` — conjunto rotulado |
+| Releases | entradas versionadas do `CHANGELOG.md` |
+
 ### Telemetria ao vivo
 
 <img src="assets/telemetry-dashboard.png" width="900" alt="Dashboard de telemetria — gauges, execuções, custo por tier"/>
