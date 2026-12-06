@@ -145,6 +145,8 @@ Cada número da tabela vem de uma fonte verificável no código-fonte — não d
 |---|---|
 | 🎬 Vídeo — tour do site (5:52, narrado) | [docs/VIDEO-SITE-ORCHESTRATOR.mp4](docs/VIDEO-SITE-ORCHESTRATOR.mp4) |
 | 🎬 Vídeo — apresentação em slides (6:07) | [docs/VIDEO-APRESENTACAO-SLIDES.mp4](docs/VIDEO-APRESENTACAO-SLIDES.mp4) |
+
+![Tour do site narrado](docs/VIDEO-SITE-ORCHESTRATOR.mp4)
 | 📄 Comparativo de custos (ROI) | [docs/Orquestrador_Comparativo_Custos.pdf](docs/Orquestrador_Comparativo_Custos.pdf) |
 
 ### Artefatos reais gerados pelos agentes
