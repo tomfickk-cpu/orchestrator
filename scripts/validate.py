@@ -7,7 +7,7 @@ errors, checked = [], 0
 readme = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
 links = set(re.findall(r"\]\(([^)#\s]+)\)", readme))
 for link in sorted(links):
-    if link.startswith(("http://", "https://", "mailto:")):
+    if link.startswith(("http://", "https://", "mailto:")) or link in (".", "./"):
         continue
     path = os.path.join(ROOT, link.replace("/", os.sep))
     checked += 1
