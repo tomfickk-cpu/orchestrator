@@ -1,0 +1,12 @@
+name: repo-checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Valida integridade do repositorio (links, imagens, PDFs)
+        run: python3 scripts/validate.py
