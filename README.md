@@ -19,6 +19,18 @@
 
 ---
 
+## Demo — o motor rodando de verdade
+
+Health check dos agentes, roteamento real de um pedido ("checkout Pix com webhook") para especialistas no DAG, fila durável e extrato de custo por execução:
+
+<div align="center">
+<img src="assets/demo-terminal.gif" width="900" alt="Orchestrator — demo do motor no terminal"/>
+</div>
+
+> **Produto:** o Orchestrator empacotado está no ar em [meupack.dev](https://meupack.dev)
+
+---
+
 ## Visão geral
 
 O **Orchestrator** é uma plataforma de orquestração multiagente de produção — não um protótipo, não um wrapper de LLM. Ele recebe um objetivo em linguagem natural, identifica a intenção, seleciona o especialista certo entre **916 agentes catalogados**, delega a execução em paralelo e audita cada decisão.
