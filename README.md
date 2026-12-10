@@ -4,16 +4,16 @@
 
 ### Plataforma de Orquestração Neural Multiagente
 
-**928 agentes de IA especializados · 1.349 testes automatizados · v4.67.0**
+**966 agentes de IA especializados · 1.367 testes automatizados · v4.70.0**
 
-[![Agents](https://img.shields.io/badge/agentes-928-22d3ee)](.)
-[![Tests](https://img.shields.io/badge/testes-1115%20|%20cobertura%20100%25-34d399)](.)
-[![Release](https://img.shields.io/badge/release-v4.67.0-a855f7)](.)
+[![Agents](https://img.shields.io/badge/agentes-966-22d3ee)](.)
+[![Tests](https://img.shields.io/badge/testes-1367%20|%20cobertura%2090.5%25-34d399)](.)
+[![Release](https://img.shields.io/badge/release-v4.70.0-a855f7)](.)
 [![License](https://img.shields.io/badge/código-proprietário-fbbf24)](.)
 
 <img src="assets/cover.png" width="900" alt="Orchestrator — cover"/>
 
-*O cérebro que coordena 928 agentes de IA para executar qualquer tarefa de software, engenharia e negócio — em segundos.*
+*O cérebro que coordena 966 agentes de IA para executar qualquer tarefa de software, engenharia e negócio — em segundos.*
 
 </div>
 
@@ -33,7 +33,7 @@ Health check dos agentes, roteamento real de um pedido ("checkout Pix com webhoo
 
 ## Visão geral
 
-O **Orchestrator** é uma plataforma de orquestração multiagente de produção — não um protótipo, não um wrapper de LLM. Ele recebe um objetivo em linguagem natural, identifica a intenção, seleciona o especialista certo entre **928 agentes catalogados**, delega a execução em paralelo e audita cada decisão.
+O **Orchestrator** é uma plataforma de orquestração multiagente de produção — não um protótipo, não um wrapper de LLM. Ele recebe um objetivo em linguagem natural, identifica a intenção, seleciona o especialista certo entre **966 agentes catalogados**, delega a execução em paralelo e audita cada decisão.
 
 O projeto demonstra, em código real e operação contínua:
 
@@ -44,7 +44,7 @@ O projeto demonstra, em código real e operação contínua:
 - **Resiliência** — fila durável SQLite com leases, retry com backoff, idempotência por step-key e resume de runs interrompidos
 - **Auditabilidade** — ledger append-only (event sourcing leve) com replay completo de cada run
 - **Observabilidade** — métricas Prometheus, dashboards Grafana provisionados, logs estruturados JSONL e health persistente por agente
-- **Qualidade de release** — 1.349 testes automatizados, cobertura de 92,8%, catálogo validado por JSON Schema
+- **Qualidade de release** — 1.367 testes automatizados, cobertura de 92,8%, catálogo validado por JSON Schema
 - **MCP & Context Engineering** — integração via Model Context Protocol, regras anti-alucinação (PlayMode) com exploração automática de codebase
 - **Engenharia real** — agentes verticais de BIM (FreeCAD→IFC), mecânica (OpenSCAD→STL), estrutural (CalculiX FEM), elétrica (KiCad→Gerbers) e verticais brasileiras (LGPD, eMAG, Pix/BACEN, licitações, reforma tributária)
 - **Voz nativa** — comando de voz `00001` com respostas TTS em pt-BR
@@ -81,8 +81,8 @@ Extraídas do ledger de execuções — não são estimativas de marketing:
 
 | Métrica | Valor |
 |---|---|
-| Agentes especializados catalogados | **928** (schema-first, 0 referências quebradas) |
-| Testes automatizados | **1.349** — 92,8% de cobertura |
+| Agentes especializados catalogados | **966** (schema-first, 0 referências quebradas) |
+| Testes automatizados | **1.367** — 90,5% de cobertura |
 | Núcleo do orquestrador | **6.583 linhas** de pipeline auditável |
 | Execuções registradas no ledger | **157 runs** |
 | Taxa de sucesso | **90,4%** (41 retries recuperados) |
@@ -160,7 +160,7 @@ Documentos técnicos produzidos de ponta a ponta pela plataforma — evidência,
 | Especificação de projeto BIM (FreeCAD→IFC4) | [abrir](docs/artefatos-reais/especificacao-projeto-bim.pdf) |
 | Análise estrutural FEM (CalculiX, validação analítica) | [abrir](docs/artefatos-reais/relatorio-analise-estrutural-fem.pdf) |
 | Projeto de PCB KiCad (placa IoT 2 camadas → Gerbers) | [abrir](docs/artefatos-reais/projeto-pcb-kicad.pdf) |
-| Plano de arquitetura de software (928 agentes, gate 1.349) | [abrir](docs/artefatos-reais/plano-arquitetura-software.pdf) |
+| Plano de arquitetura de software (966 agentes, gate 1.367) | [abrir](docs/artefatos-reais/plano-arquitetura-software.pdf) |
 
 <img src="assets/site-hero.png" width="440" alt="Site — hero"/> <img src="assets/site-dashboards.png" width="440" alt="Site — dashboards"/>
 
@@ -168,7 +168,7 @@ Documentos técnicos produzidos de ponta a ponta pela plataforma — evidência,
 
 ## English summary
 
-**Orchestrator** is a production-grade multi-agent orchestration platform: 928 cataloged AI agents, intent-based routing with explicit confidence and multi-layer fallback, DAG-wave parallel delegation, cognitive model tiering with automatic quality gating and escalation, durable SQLite queues with leases and idempotent resume, an append-only run ledger with full replay, real token/cost metering across 4 budget ceilings, Prometheus/Grafana observability, and a 1,349-test quality gate at 92.8% coverage. It also ships vertical engineering agents (BIM, mechanical, structural FEM, PCB) and Brazil-native compliance automation (LGPD, eMAG, Pix/BACEN). Built end-to-end using AI-native development: MCP, context engineering, spec-first and typed subagents.
+**Orchestrator** is a production-grade multi-agent orchestration platform: 966 cataloged AI agents, intent-based routing with explicit confidence and multi-layer fallback, DAG-wave parallel delegation, cognitive model tiering with automatic quality gating and escalation, durable SQLite queues with leases and idempotent resume, an append-only run ledger with full replay, real token/cost metering across 4 budget ceilings, Prometheus/Grafana observability, and a 1.367-test quality gate at 90.5% coverage. It also ships vertical engineering agents (BIM, mechanical, structural FEM, PCB) and Brazil-native compliance automation (LGPD, eMAG, Pix/BACEN). Built end-to-end using AI-native development: MCP, context engineering, spec-first and typed subagents.
 
 ---
 
