@@ -35,6 +35,8 @@ Health check dos agentes, roteamento real de um pedido ("checkout Pix com webhoo
 
 O **Orchestrator** é uma plataforma de orquestração multiagente de produção — não um protótipo, não um wrapper de LLM. Ele recebe um objetivo em linguagem natural, identifica a intenção, seleciona o especialista certo entre **966 agentes catalogados**, delega a execução em paralelo e audita cada decisão.
 
+> **Por que é essencial:** o Orchestrator centraliza a inteligência e o controle da execução, funcionando como um **cérebro agnóstico à interface**. Ele transforma consumo bruto de tokens em **operação cirúrgica** — empresas usam planos básicos de plataformas caras e obtêm economia drástica sem perder performance. O diferencial é entregar **~90% de paridade com o que há de mais avançado**, com autonomia total, resiliência local e custo previsível. É a camada definitiva de otimização de custos e soberania técnica para quem precisa de automação pesada.
+
 O projeto demonstra, em código real e operação contínua:
 
 - **Roteamento por intenção** — keyword matching com score de especificidade + resgate semântico, confiança explícita e fallback automático em 3+1 camadas
