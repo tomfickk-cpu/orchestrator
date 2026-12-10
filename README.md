@@ -144,10 +144,12 @@ Cada número da tabela vem de uma fonte verificável no código-fonte — não d
 | Recurso | Arquivo |
 |---|---|
 | 🎬 Vídeo — tour do site (5:52, narrado) | [docs/VIDEO-SITE-ORCHESTRATOR.mp4](docs/VIDEO-SITE-ORCHESTRATOR.mp4) |
-| 🎬 Vídeo — apresentação em slides (6:07) | [docs/VIDEO-APRESENTACAO-SLIDES.mp4](docs/VIDEO-APRESENTACAO-SLIDES.mp4) |
+| 🎬 Vídeo — apresentação em slides (6:54, narrado) | [docs/VIDEO-APRESENTACAO-SLIDES.mp4](docs/VIDEO-APRESENTACAO-SLIDES.mp4) |
 | 📄 Comparativo de custos (ROI) | [docs/Orquestrador_Comparativo_Custos.pdf](docs/Orquestrador_Comparativo_Custos.pdf) |
 
 https://github.com/user-attachments/assets/02b162da-497c-4a4f-b2e4-7ce0f5df0f26
+
+https://github.com/user-attachments/assets/67bda1e2-f13f-4da0-8dc4-4df7fcd7b4ff
 
 ### Artefatos reais gerados pelos agentes
 
