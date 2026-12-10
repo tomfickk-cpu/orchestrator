@@ -145,11 +145,11 @@ Cada número da tabela vem de uma fonte verificável no código-fonte — não d
 
 | Recurso | Arquivo |
 |---|---|
-| 🎬 Vídeo — tour do site (5:52, narrado) | [docs/VIDEO-SITE-ORCHESTRATOR.mp4](docs/VIDEO-SITE-ORCHESTRATOR.mp4) |
+| 🎬 Vídeo — tour do site (2:31, narrado) | [docs/VIDEO-SITE-ORCHESTRATOR.mp4](docs/VIDEO-SITE-ORCHESTRATOR.mp4) |
 | 🎬 Vídeo — apresentação em slides (7:17, narrado) | [docs/VIDEO-APRESENTACAO-SLIDES.mp4](docs/VIDEO-APRESENTACAO-SLIDES.mp4) — [▶ assistir no YouTube](https://youtu.be/XGYxpYEAnoc) |
 | 📄 Comparativo de custos (ROI) | [docs/Orquestrador_Comparativo_Custos.pdf](docs/Orquestrador_Comparativo_Custos.pdf) |
 
-https://github.com/user-attachments/assets/02b162da-497c-4a4f-b2e4-7ce0f5df0f26
+https://github.com/user-attachments/assets/71f4bf31-e280-4c5e-9175-b60b57f81c3b
 
 https://github.com/user-attachments/assets/67bda1e2-f13f-4da0-8dc4-4df7fcd7b4ff
 
