@@ -165,7 +165,7 @@ Cada número da tabela vem de uma fonte verificável no código-fonte — não d
 
 | Recurso | Arquivo |
 |---|---|
-| 🎬 Vídeo — run E2E real (0:47, narrado): meta → roteamento por intenção → execução no host → verdict → ledger | [docs/VIDEO-DEMO-RUN-E2E.mp4](docs/VIDEO-DEMO-RUN-E2E.mp4) |
+| 🎬 Vídeo — run E2E real (0:56, narrado): meta → roteamento por intenção → execução no host → verdict → ledger | [docs/VIDEO-DEMO-RUN-E2E.mp4](docs/VIDEO-DEMO-RUN-E2E.mp4) |
 | 🎬 Vídeo — tour do site (2:31, narrado) | [docs/VIDEO-SITE-ORCHESTRATOR.mp4](docs/VIDEO-SITE-ORCHESTRATOR.mp4) |
 | 🎬 Vídeo — apresentação em slides (7:17, narrado) | [docs/VIDEO-APRESENTACAO-SLIDES.mp4](docs/VIDEO-APRESENTACAO-SLIDES.mp4) — [▶ assistir no YouTube](https://youtu.be/XGYxpYEAnoc) |
 | 📄 Comparativo de custos (ROI) | [docs/Orquestrador_Comparativo_Custos.pdf](docs/Orquestrador_Comparativo_Custos.pdf) |
