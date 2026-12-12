@@ -141,6 +141,13 @@ Cada número da tabela vem de uma fonte verificável no código-fonte — não d
 
 [Limites conhecidos](docs/limits.md) · [Segurança](SECURITY.md)
 
+## Núcleo aberto e métricas verificáveis
+
+| Recurso | Onde |
+|---|---|
+| **Núcleo open-source (MIT)** | [intent-router](https://github.com/tomfickk-cpu/intent-router) — roteamento por intenção com o mesmo contrato de produção + `agents.schema.json` + testes + CI |
+| **Eval de acerto real** | [docs/eval/latest.md](docs/eval/latest.md) — tarefas de referência por domínio, aceite = artefato verificado (não só "run completou"), com data e amostra |
+
 ---
 
 ## Stack e práticas de engenharia
