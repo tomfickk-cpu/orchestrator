@@ -149,6 +149,7 @@ Cada número da tabela vem de uma fonte verificável no código-fonte — não d
 | **Eval de acerto real** | [docs/eval/latest.md](docs/eval/latest.md) — tarefas de referência por domínio, aceite = artefato verificado (não só "run completou"), com data e amostra |
 | **Estudo de caso SaaS** | [docs/CASE-STUDY.md](docs/CASE-STUDY.md) — 2 tenants, 1.125 eventos de uso, 2.792 interações em 52 dias, 71,9% pass em metas reais, economia de custo 98,8% (tiering) — tudo com fonte |
 | **Benchmarks reproduzíveis** | [docs/benchmarks/latest.md](docs/benchmarks/latest.md) — latência de roteamento p50/p95 (in-process e CLI), taxa de sucesso por origem, causas de perda e custo por run, com método e dados brutos |
+| **Recuperação de falha** | [docs/failure-recovery.md](docs/failure-recovery.md) — a fila retoma depois da queda: `interrupted` → resume sweep → veredito final, com run real e receita de reprodução |
 
 ---
 
