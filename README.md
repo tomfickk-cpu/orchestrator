@@ -148,6 +148,7 @@ Cada número da tabela vem de uma fonte verificável no código-fonte — não d
 | **Núcleo open-source (MIT)** | [intent-router](https://github.com/tomfickk-cpu/intent-router) — roteamento por intenção com o mesmo contrato de produção + `agents.schema.json` + testes + CI |
 | **Eval de acerto real** | [docs/eval/latest.md](docs/eval/latest.md) — tarefas de referência por domínio, aceite = artefato verificado (não só "run completou"), com data e amostra |
 | **Estudo de caso SaaS** | [docs/CASE-STUDY.md](docs/CASE-STUDY.md) — 2 tenants, 1.125 eventos de uso, 2.792 interações em 52 dias, 71,9% pass em metas reais, economia de custo 98,8% (tiering) — tudo com fonte |
+| **Benchmarks reproduzíveis** | [docs/benchmarks/latest.md](docs/benchmarks/latest.md) — latência de roteamento p50/p95 (in-process e CLI), taxa de sucesso por origem, causas de perda e custo por run, com método e dados brutos |
 
 ---
 

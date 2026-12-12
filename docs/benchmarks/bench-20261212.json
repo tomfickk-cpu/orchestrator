@@ -1,0 +1,137 @@
+{
+  "ts": "2026-12-12T05:56:54-03:00",
+  "host": "PROJETOSDESOFTW",
+  "method": {
+    "route_fn": "route_goal() x300 calls sobre 6 metas, percentil linear",
+    "route_cli": "orchestrator.py --json x6"
+  },
+  "route_fn": {
+    "n": 300,
+    "unit": "ms",
+    "min": 14.17,
+    "p50": 23.09,
+    "p95": 33.237,
+    "max": 73.058
+  },
+  "route_cli": {
+    "n": 6,
+    "unit": "s",
+    "min": 1.09,
+    "p50": 1.23,
+    "p95": 3.87,
+    "max": 4.71
+  },
+  "stats": {
+    "total": 106,
+    "plan_salvaged": 0,
+    "by_cause": {
+      "empty_plan": 72,
+      "review_reject": 20,
+      "dedup": 15,
+      "interrupted": 11,
+      "host_timeout": 8,
+      "cmd_fail": 7,
+      "unknown": 4
+    },
+    "causes_today": {
+      "empty_plan": 8,
+      "interrupted": 8,
+      "review_reject": 1
+    },
+    "causes_7d": {
+      "host_timeout": 8,
+      "empty_plan": 72,
+      "interrupted": 12,
+      "review_reject": 20,
+      "dedup": 15,
+      "cmd_fail": 7,
+      "unknown": 4
+    },
+    "verdicts": {
+      "pass": 32,
+      "incomplete": 56,
+      "info": 18
+    },
+    "tenant": null,
+    "llm_cost": null,
+    "pass_rate": 0.364,
+    "recent_50": 50,
+    "recent_pass_rate": 0.375,
+    "user_pass_rate": 0.719,
+    "user_pass_rate_recent": 0.0,
+    "by_src": {
+      "retry": {
+        "total": 5,
+        "verdicts": {
+          "pass": 3,
+          "incomplete": 2
+        },
+        "pass_rate": 0.6
+      },
+      "goal": {
+        "total": 146,
+        "verdicts": {
+          "pass": 105,
+          "incomplete": 28,
+          "pending": 2,
+          "interrupted": 2,
+          "fail": 9
+        },
+        "pass_rate": 0.719
+      },
+      "counted": {
+        "total": 0,
+        "verdicts": {},
+        "pass_rate": null
+      },
+      "diag": {
+        "total": 66,
+        "verdicts": {
+          "incomplete": 50,
+          "pass": 5,
+          "info": 11
+        },
+        "pass_rate": 0.091
+      },
+      "horae": {
+        "total": 10,
+        "verdicts": {
+          "incomplete": 5,
+          "pass": 5
+        },
+        "pass_rate": 0.5
+      },
+      "sched": {
+        "total": 11,
+        "verdicts": {
+          "pass": 5,
+          "incomplete": 6
+        },
+        "pass_rate": 0.455
+      },
+      "resume": {
+        "total": 37,
+        "verdicts": {
+          "incomplete": 19,
+          "pass": 9,
+          "interrupted": 1,
+          "pending": 1,
+          "info": 7
+        },
+        "pass_rate": 0.3
+      },
+      "selfevolve": {
+        "total": 8,
+        "verdicts": {
+          "incomplete": 6,
+          "pass": 2
+        },
+        "pass_rate": 0.25
+      }
+    }
+  },
+  "usage": {
+    "raw": "EXTRATO DE CONSUMO — todo o historico\n  runs: 16 · passos executados: 24\n\n  API EXTERNA (pago):\n    passos que consumiram API: 9\n    tokens pagos: 4,907\n      · execucao das tarefas: 0 tokens (0 sessoes · mercado US$ 0.0000)\n      · roteamento/autocriacao: 4,907 tokens (5 chamadas · mercado US$ 0.0098)\n    custo real cobrado: US$ 0.0000\n    valor de mercado desses tokens: US$ 0.0098\n\n  MOTOR INTERNO (gratis):\n    passos resolvidos internamente: 15 (62.5%)\n    desses, cache sem custo novo: 1\n\n  ECONOMIA vs tudo-em-strong:\n    custo hipotetico: US$ 0.3255\n    economizado: US$ 0.3215 (98.8%)\n",
+    "stderr": ""
+  }
+}
