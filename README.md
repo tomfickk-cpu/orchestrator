@@ -130,6 +130,19 @@ Cada número da tabela vem de uma fonte verificável no código-fonte — não d
 
 ---
 
+## Decisões de arquitetura (ADRs)
+
+| ADR | Decisão |
+|---|---|
+| [0001](docs/adr/0001-fila-propria-sqlite.md) | Fila própria em SQLite — por que não Temporal/Celery |
+| [0002](docs/adr/0002-ledger-append-only.md) | Ledger append-only + replay como fonte da verdade |
+| [0003](docs/adr/0003-tiering-cognitivo.md) | Tiering cognitivo com avaliador (custo vs paridade) |
+| [0004](docs/adr/0004-roteamento-por-intencao.md) | Roteamento por intenção multi-sinal, < 1s determinístico |
+
+[Limites conhecidos](docs/limits.md) · [Segurança](SECURITY.md)
+
+---
+
 ## Stack e práticas de engenharia
 
 - **Linguagens:** Python (núcleo), TypeScript/Node (integrações, bridge MCP), JavaScript (site)
