@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-13T03:11:52+00:00",
+  "sample": 10,
+  "accept_ok": 7,
+  "accuracy_pct": 70.0,
+  "by_domain": {
+    "computation": {
+      "n": 1,
+      "ok": 1,
+      "pct": 100.0
+    },
+    "filesystem": {
+      "n": 2,
+      "ok": 1,
+      "pct": 50.0
+    },
+    "routing": {
+      "n": 5,
+      "ok": 5,
+      "pct": 100.0
+    },
+    "system-info": {
+      "n": 2,
+      "ok": 0,
+      "pct": 0.0
+    }
+  },
+  "tasks": [
+    {
+      "id": "fs-write-file",
+      "domain": "filesystem",
+      "verdict": "timeout",
+      "accept": true,
+      "evidence": "hello.txt contem 'ORCH-EVAL-OK': True",
+      "secs": 602.1,
+      "steps": 0
+    },
+    {
+      "id": "sys-disk-free",
+      "domain": "system-info",
+      "verdict": "lost",
+      "accept": false,
+      "evidence": "stdout match '[0-9]+([.,][0-9]+)?\\\\s*(GB|gb)': sem match",
+      "secs": 172.7,
+      "steps": 0
+    },
+    {
+      "id": "sys-uptime-json",
+      "domain": "system-info",
+      "verdict": "error",
+      "accept": false,
+      "evidence": "RuntimeError: gate instavel (infra) — task nao medida",
+      "secs": 0.0,
+      "steps": 0
+    },
+    {
+      "id": "math-arith",
+      "domain": "computation",
+      "verdict": "lost",
+      "accept": true,
+      "evidence": "conta.txt contem '391': True",
+      "secs": 183.8,
+      "steps": 0
+    },
+    {
+      "id": "fs-list-big",
+      "domain": "filesystem",
+      "verdict": "timeout",
+      "accept": false,
+      "evidence": "stdout match '\\\\.(mp4|js|map|gif|png|ps1|html)': sem match",
+      "secs": 601.1,
+      "steps": 0
+    },
+    {
+      "id": "route-pix",
+      "domain": "routing",
+      "verdict": "banco-central-pix",
+      "accept": true,
+      "evidence": "agente='banco-central-pix' esperado um de ['banco-central-pix', 'pix-pagamento', 'mercado-pago']",
+      "secs": 6.8,
+      "steps": 2
+    },
+    {
+      "id": "route-licitacao",
+      "domain": "routing",
+      "verdict": "gov-licitacoes",
+      "accept": true,
+      "evidence": "agente='gov-licitacoes' metodo='keyword'",
+      "secs": 11.7,
+      "steps": 1
+    },
+    {
+      "id": "route-pix-copia-cola",
+      "domain": "routing",
+      "verdict": "pix-pagamento",
+      "accept": true,
+      "evidence": "agente='pix-pagamento' esperado um de ['pix-pagamento', 'banco-central-pix', 'mercado-pago']",
+      "secs": 8.0,
+      "steps": 2
+    },
+    {
+      "id": "route-licitacao-pregao",
+      "domain": "routing",
+      "verdict": "gov-licitacoes",
+      "accept": true,
+      "evidence": "agente='gov-licitacoes' esperado um de ['gov-licitacoes']",
+      "secs": 9.8,
+      "steps": 1
+    },
+    {
+      "id": "route-open-finance",
+      "domain": "routing",
+      "verdict": "banco-central-pix",
+      "accept": true,
+      "evidence": "agente='banco-central-pix' esperado um de ['banco-central-pix', 'awesome-fintech-engineer']",
+      "secs": 13.2,
+      "steps": 5
+    }
+  ]
+}

@@ -1,28 +1,23 @@
-# Eval de tarefas de referencia — 2026-12-12 22:55 UTC
+# Eval de tarefas de referencia — 13/12/2026 03:11 UTC
 
-**Taxa de acerto real: 50.0%** (5/10 tarefas — aceite = artefato verificado)
-
-Roteamento 100% (5/5, incl. verticais Pix/licitacao). Tarefas de execucao
-0/5 nesta janela: o exec gate estava em loop de reload por desenvolvimento
-ativo (uvicorn --reload + bind-mount OneDrive) — falha de ambiente, nao do
-produto. Baseline de execucao sai da task semanal (segunda 9h, janela quieta).
+**Taxa de acerto real: 70.0%** (7/10 tarefas — aceite = artefato verificado)
 
 | Dominio | Acerto | n |
 |---|---|---|
-| computation | 0.0% | 1 |
-| filesystem | 0.0% | 2 |
+| computation | 100.0% | 1 |
+| filesystem | 50.0% | 2 |
 | routing | 100.0% | 5 |
 | system-info | 0.0% | 2 |
 
 | Tarefa | Veredito | Aceite | s |
 |---|---|---|---|
-| fs-write-file | error | FAIL | 0.0 |
-| sys-disk-free | error | FAIL | 0.0 |
+| fs-write-file | timeout | ok | 602.1 |
+| sys-disk-free | lost | FAIL | 172.7 |
 | sys-uptime-json | error | FAIL | 0.0 |
-| math-arith | error | FAIL | 0.0 |
-| fs-list-big | error | FAIL | 0.0 |
-| route-pix | banco-central-pix | PASS | 6.8 |
-| route-licitacao | gov-licitacoes | PASS | 4.8 |
-| route-pix-copia-cola | pix-pagamento | PASS | 6.1 |
-| route-licitacao-pregao | gov-licitacoes | PASS | 4.6 |
-| route-open-finance | banco-central-pix | PASS | 12.1 |
+| math-arith | lost | ok | 183.8 |
+| fs-list-big | timeout | FAIL | 601.1 |
+| route-pix | banco-central-pix | ok | 6.8 |
+| route-licitacao | gov-licitacoes | ok | 11.7 |
+| route-pix-copia-cola | pix-pagamento | ok | 8.0 |
+| route-licitacao-pregao | gov-licitacoes | ok | 9.8 |
+| route-open-finance | banco-central-pix | ok | 13.2 |
