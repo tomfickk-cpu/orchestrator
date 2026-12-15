@@ -4,10 +4,10 @@
 
 ### Plataforma de Orquestração Neural Multiagente
 
-**966 agentes de IA especializados · 1.367 testes automatizados · v4.70.0**
+**966 agentes de IA especializados · 2.241 testes automatizados · v4.70.0**
 
 [![Agents](https://img.shields.io/badge/agentes-966-22d3ee)](.)
-[![Tests](https://img.shields.io/badge/testes-1367%20|%20cobertura%2090.5%25-34d399)](.)
+[![Tests](https://img.shields.io/badge/testes-2241%20|%20cobertura%20%3E%3D90%25-34d399)](.)
 [![Release](https://img.shields.io/badge/release-v4.70.0-a855f7)](.)
 [![License](https://img.shields.io/badge/código-proprietário-fbbf24)](.)
 
@@ -35,7 +35,7 @@ Health check dos agentes, roteamento real de um pedido ("checkout Pix com webhoo
 
 O **Orchestrator** é uma plataforma de orquestração multiagente de produção — não um protótipo, não um wrapper de LLM. Ele recebe um objetivo em linguagem natural, identifica a intenção, seleciona o especialista certo entre **966 agentes catalogados**, delega a execução em paralelo e audita cada decisão.
 
-> **Por que é essencial:** o Orchestrator centraliza a inteligência e o controle da execução, funcionando como um **cérebro agnóstico à interface**. Ele transforma consumo bruto de tokens em **operação cirúrgica** — empresas usam planos básicos de plataformas caras e obtêm economia drástica sem perder performance. O diferencial é entregar **~90% de paridade com o que há de mais avançado**, com autonomia total, resiliência local e custo previsível. É a camada definitiva de otimização de custos e soberania técnica para quem precisa de automação pesada.
+> **Por que é essencial:** o Orchestrator centraliza a inteligência e o controle da execução, funcionando como um **cérebro agnóstico à interface**. Ele transforma consumo bruto de tokens em **operação cirúrgica** — empresas usam planos básicos de plataformas caras e obtêm economia drástica sem perder performance. O diferencial é **economia drástica medida** — 98,8% de redução de custo por tiering no estudo de caso real — com autonomia total, resiliência local e custo previsível. A comparação controlada de qualidade vs. modelos frontier é publicada em benchmarks conforme os testes lado a lado amadurecem. É a camada definitiva de otimização de custos e soberania técnica para quem precisa de automação pesada.
 
 O projeto demonstra, em código real e operação contínua:
 
@@ -46,7 +46,7 @@ O projeto demonstra, em código real e operação contínua:
 - **Resiliência** — fila durável SQLite com leases, retry com backoff, idempotência por step-key e resume de runs interrompidos
 - **Auditabilidade** — ledger append-only (event sourcing leve) com replay completo de cada run
 - **Observabilidade** — métricas Prometheus, dashboards Grafana provisionados, logs estruturados JSONL e health persistente por agente
-- **Qualidade de release** — 1.367 testes automatizados, cobertura de 92,8%, catálogo validado por JSON Schema
+- **Qualidade de release** — 2.241 testes automatizados coletados (`pytest --collect-only`), gate de cobertura ≥90%, catálogo validado por JSON Schema
 - **MCP & Context Engineering** — integração via Model Context Protocol, regras anti-alucinação (PlayMode) com exploração automática de codebase
 - **Engenharia real** — agentes verticais de BIM (FreeCAD→IFC), mecânica (OpenSCAD→STL), estrutural (CalculiX FEM), elétrica (KiCad→Gerbers) e verticais brasileiras (LGPD, eMAG, Pix/BACEN, licitações, reforma tributária)
 - **Voz nativa** — comando de voz `00001` com respostas TTS em pt-BR
@@ -84,10 +84,10 @@ Extraídas do ledger de execuções — não são estimativas de marketing:
 | Métrica | Valor |
 |---|---|
 | Agentes especializados catalogados | **966** (schema-first, 0 referências quebradas) |
-| Testes automatizados | **1.367** — 90,5% de cobertura |
-| Núcleo do orquestrador | **6.583 linhas** de pipeline auditável |
-| Execuções registradas no ledger | **157 runs** |
-| Taxa de sucesso | **90,4%** (41 retries recuperados) |
+| Testes automatizados | **2.241** coletados — gate de cobertura ≥90% |
+| Núcleo do orquestrador | **8.697 linhas** de pipeline auditável |
+| Execuções registradas no ledger | **175 runs** (20-set → 8-dez-2026, 0 simuladas) |
+| Taxa de sucesso | **89,7%** (157 ok de 175) — **42 runs só passaram após fallback automático** |
 | Roteamento por objetivo | **< 1s**, determinístico |
 | Avaliação de roteamento | **54 casos** rotulados · 100% no padrão (multi-signal) |
 | Metering de custo | real por run, agente e domínio — 4 tetos de budget |
@@ -147,7 +147,7 @@ Cada número da tabela vem de uma fonte verificável no código-fonte — não d
 |---|---|
 | **Núcleo open-source (MIT)** | [intent-router](https://github.com/tomfickk-cpu/intent-router) — roteamento por intenção com o mesmo contrato de produção + `agents.schema.json` + testes + CI [![ci](https://github.com/tomfickk-cpu/intent-router/actions/workflows/ci.yml/badge.svg)](https://github.com/tomfickk-cpu/intent-router/actions/workflows/ci.yml) |
 | **Eval de acerto real** | [docs/eval/latest.md](docs/eval/latest.md) — tarefas de referência por domínio, aceite = artefato verificado (não só "run completou"), com data e amostra |
-| **Estudo de caso SaaS** | [docs/CASE-STUDY.md](docs/CASE-STUDY.md) — 2 tenants, 1.125 eventos de uso, 2.792 interações em 52 dias, 71,9% pass em metas reais, economia de custo 98,8% (tiering) — tudo com fonte |
+| **Estudo de caso SaaS** | [docs/CASE-STUDY.md](docs/CASE-STUDY.md) — 2 tenants, 1.125 eventos de uso, 2.792 interações em 52 dias, **71,9% pass em metas reais** (medida mais rigorosa que os 89,7% do ledger, que inclui runs internas) — tudo com fonte |
 | **Benchmarks reproduzíveis** | [docs/benchmarks/latest.md](docs/benchmarks/latest.md) — latência de roteamento p50/p95 (in-process e CLI), taxa de sucesso por origem, causas de perda e custo por run, com método e dados brutos |
 | **Recuperação de falha** | [docs/failure-recovery.md](docs/failure-recovery.md) — a fila retoma depois da queda: `interrupted` → resume sweep → veredito final, com run real e receita de reprodução |
 
@@ -196,7 +196,7 @@ Documentos técnicos produzidos de ponta a ponta pela plataforma — evidência,
 
 ## English summary
 
-**Orchestrator** is a production-grade multi-agent orchestration platform: 966 cataloged AI agents, intent-based routing with explicit confidence and multi-layer fallback, DAG-wave parallel delegation, cognitive model tiering with automatic quality gating and escalation, durable SQLite queues with leases and idempotent resume, an append-only run ledger with full replay, real token/cost metering across 4 budget ceilings, Prometheus/Grafana observability, and a 1.367-test quality gate at 90.5% coverage. It also ships vertical engineering agents (BIM, mechanical, structural FEM, PCB) and Brazil-native compliance automation (LGPD, eMAG, Pix/BACEN). Built end-to-end using AI-native development: MCP, context engineering, spec-first and typed subagents.
+**Orchestrator** is a production-grade multi-agent orchestration platform: 966 cataloged AI agents, intent-based routing with explicit confidence and multi-layer fallback, DAG-wave parallel delegation, cognitive model tiering with automatic quality gating and escalation, durable SQLite queues with leases and idempotent resume, an append-only run ledger with full replay, real token/cost metering across 4 budget ceilings, Prometheus/Grafana observability, and a 2,241-test quality gate at ≥90% coverage. It also ships vertical engineering agents (BIM, mechanical, structural FEM, PCB) and Brazil-native compliance automation (LGPD, eMAG, Pix/BACEN). Built end-to-end using AI-native development: MCP, context engineering, spec-first and typed subagents.
 
 ---
 
